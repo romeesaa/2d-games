@@ -1,6 +1,6 @@
 # cross it
 
-* this was my first ever game and lucky i was able to find a good tutorial to quide me through it. link to the tut is at the bottom. * 
+* this was my first ever game and lucky i was able to find a good tutorial to quide me through it. link to the tut is at the bottom.* 
 little robert has to cross the road whilst a myriad of cars comes his way.
 can he survive without oofing? 
 
