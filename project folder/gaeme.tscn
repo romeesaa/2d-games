@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://c5lkecp2lek1i"]
+
+[ext_resource type="Texture2D" uid="uid://doghmovcgeltw" path="res://graphics/map.png" id="1_k2aqx"]
+[ext_resource type="Script" uid="uid://bwh6hivn6c1vj" path="res://gaeme.gd" id="1_qmt3t"]
+[ext_resource type="PackedScene" uid="uid://bjy1c24lq0gf7" path="res://player.tscn" id="2_2b5g2"]
+[ext_resource type="PackedScene" uid="uid://skr1th7ya32b" path="res://cute.tscn" id="3_2b5g2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8la5n"]
+size = Vector2(41, 914.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_brvga"]
+size = Vector2(1129, 33)
+
+[node name="game" type="Node2D" unique_id=1126551073]
+script = ExtResource("1_qmt3t")
+metadata/_edit_horizontal_guides_ = [1193.0, 870.0, 710.0, 1099.0, 650.0, 128.0]
+metadata/_edit_vertical_guides_ = [1901.0]
+
+[node name="Map" type="Sprite2D" parent="." unique_id=517552159]
+position = Vector2(-20.999996, -323.00003)
+scale = Vector2(2.8125, 1.4125)
+texture = ExtResource("1_k2aqx")
+
+[node name="cute" parent="." unique_id=588390661 instance=ExtResource("3_2b5g2")]
+position = Vector2(-649, -743)
+
+[node name="cute2" parent="." unique_id=103556176 instance=ExtResource("3_2b5g2")]
+
+[node name="border" type="Node2D" parent="." unique_id=678718497]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="border" unique_id=484399715]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border/StaticBody2D" unique_id=1261057302]
+position = Vector2(-539, -333)
+shape = SubResource("RectangleShape2D_8la5n")
+
+[node name="border2" type="Node2D" parent="." unique_id=1727012796]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="border2" unique_id=1352532288]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border2/StaticBody2D" unique_id=1447362138]
+position = Vector2(493, -324)
+shape = SubResource("RectangleShape2D_8la5n")
+
+[node name="border3" type="Node2D" parent="." unique_id=933252645]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="border3" unique_id=724443560]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border3/StaticBody2D" unique_id=1441670073]
+position = Vector2(-20.5, 128.5)
+shape = SubResource("RectangleShape2D_brvga")
+
+[node name="border3" type="Node2D" parent="border3" unique_id=732857717]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="border3/border3" unique_id=2090149211]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border3/border3/StaticBody2D" unique_id=138992646]
+position = Vector2(-5, -752)
+shape = SubResource("RectangleShape2D_brvga")
+
+[node name="player" parent="." unique_id=567770157 instance=ExtResource("2_2b5g2")]
+position = Vector2(-34, 62)
+
+[node name="Timer" type="Timer" parent="." unique_id=818341440]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
