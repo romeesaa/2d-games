@@ -1,6 +1,6 @@
 # cross it
 
- ___this was my first ever game and lucky i was able to find a good tutorial to quide me through it. link to the tut is at the bottom.___ 
+ ___this was my first ever game and luckily i was able to find a good tutorial to quide me through it. link to the tut is at the bottom.___ 
 little robert has to cross the road whilst a myriad of cars comes his way.
 can he survive without oofing? 
 
@@ -12,3 +12,10 @@ can he survive without oofing?
  * how to prevent my character from entering the 6th dimension.
   
   
+
+
+
+
+
+# credits where they are due.
+https://www.youtube.com/watch?v=TLG2yVpLDT8&t=9931s 
