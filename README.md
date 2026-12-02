@@ -10,6 +10,11 @@ this was my second ever game and it has some bugs buttt i wanna move on making s
 # the game
 the game only ends if you hit a car else wise you are free to live !!
 
+# the struggles
+* figuring out the transition bits
+* making cars appear on my screen
+* writing the scripts
+wasnt too hard but wasnt easy either.
 # everything i learnt whilst making this game
  * gd script (everything kind of makes sense now yeppie, was actually make my character move on the screen)
  * static body 2d, character body 2d, rigid body 2d
