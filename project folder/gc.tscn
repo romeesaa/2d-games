@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://t5l6fahc0swd"]
+
+[ext_resource type="Script" uid="uid://bqn64sgh4ijdj" path="res://gc.gd" id="1_dtrqc"]
+[ext_resource type="Texture2D" uid="uid://b8fq8sgkmu4dx" path="res://graphics/objects/green car.png" id="1_lbi2t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8la5n"]
+size = Vector2(93, 49)
+
+[node name="car" type="Area2D" unique_id=829807790]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_dtrqc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1916840200]
+position = Vector2(1.800003, -180)
+rotation = 1.5707964
+scale = Vector2(3, 4.38)
+texture = ExtResource("1_lbi2t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=841813397]
+position = Vector2(-2, -181)
+shape = SubResource("RectangleShape2D_8la5n")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1886399040]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

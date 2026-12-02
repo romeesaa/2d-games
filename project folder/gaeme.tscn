@@ -4,63 +4,125 @@
 [ext_resource type="Script" uid="uid://bwh6hivn6c1vj" path="res://gaeme.gd" id="1_qmt3t"]
 [ext_resource type="PackedScene" uid="uid://bjy1c24lq0gf7" path="res://player.tscn" id="2_2b5g2"]
 [ext_resource type="PackedScene" uid="uid://skr1th7ya32b" path="res://cute.tscn" id="3_2b5g2"]
+[ext_resource type="AudioStream" uid="uid://d05385du5fc0j" path="res://audio/S31-City on Speed.ogg" id="5_ictqi"]
+[ext_resource type="PackedScene" uid="uid://1cywkjto722j" path="res://tree.tscn" id="6_5yjc4"]
+[ext_resource type="PackedScene" uid="uid://cap6hfx73a1tu" path="res://static_body_2d.tscn" id="7_cq4o1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8la5n"]
 size = Vector2(41, 914.25)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_brvga"]
-size = Vector2(1129, 33)
+size = Vector2(1143, 33)
 
 [node name="game" type="Node2D" unique_id=1126551073]
 script = ExtResource("1_qmt3t")
-metadata/_edit_horizontal_guides_ = [1193.0, 870.0, 710.0, 1099.0, 650.0, 128.0]
-metadata/_edit_vertical_guides_ = [1901.0]
+metadata/_edit_horizontal_guides_ = [1193.0, 870.0, 710.0, 1099.0, 650.0, 2065.0]
 
 [node name="Map" type="Sprite2D" parent="." unique_id=517552159]
 position = Vector2(-20.999996, -323.00003)
 scale = Vector2(2.8125, 1.4125)
 texture = ExtResource("1_k2aqx")
 
-[node name="cute" parent="." unique_id=588390661 instance=ExtResource("3_2b5g2")]
-position = Vector2(-649, -743)
-
-[node name="cute2" parent="." unique_id=103556176 instance=ExtResource("3_2b5g2")]
-
 [node name="border" type="Node2D" parent="." unique_id=678718497]
 
+[node name="FinisheArea2D" type="Area2D" parent="border" unique_id=1129818616]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="border/FinisheArea2D" unique_id=1446188115]
+position = Vector2(-19, 14.340622)
+scale = Vector2(1, 1.0192491)
+polygon = PackedVector2Array(-554, -762, -549, -510, 529, -507, 521, -770)
+
 [node name="StaticBody2D" type="StaticBody2D" parent="border" unique_id=484399715]
+collision_layer = 8
+collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="border/StaticBody2D" unique_id=1261057302]
-position = Vector2(-539, -333)
+position = Vector2(-573, -326)
 shape = SubResource("RectangleShape2D_8la5n")
 
-[node name="border2" type="Node2D" parent="." unique_id=1727012796]
+[node name="StaticBody2D3" type="StaticBody2D" parent="border" unique_id=1352532288]
+collision_layer = 8
+collision_mask = 0
 
-[node name="StaticBody2D" type="StaticBody2D" parent="border2" unique_id=1352532288]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="border2/StaticBody2D" unique_id=1447362138]
-position = Vector2(493, -324)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border/StaticBody2D3" unique_id=1447362138]
+position = Vector2(525, -324)
 shape = SubResource("RectangleShape2D_8la5n")
 
-[node name="border3" type="Node2D" parent="." unique_id=933252645]
+[node name="StaticBody2D2" type="StaticBody2D" parent="border" unique_id=724443560]
+collision_layer = 8
+collision_mask = 0
 
-[node name="StaticBody2D" type="StaticBody2D" parent="border3" unique_id=724443560]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="border3/StaticBody2D" unique_id=1441670073]
-position = Vector2(-20.5, 128.5)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border/StaticBody2D2" unique_id=1441670073]
+position = Vector2(-27.5, 128.5)
 shape = SubResource("RectangleShape2D_brvga")
 
-[node name="border3" type="Node2D" parent="border3" unique_id=732857717]
+[node name="StaticBody2D4" type="StaticBody2D" parent="border" unique_id=2090149211]
+position = Vector2(-4, 13)
+collision_layer = 8
+collision_mask = 0
 
-[node name="StaticBody2D" type="StaticBody2D" parent="border3/border3" unique_id=2090149211]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="border3/border3/StaticBody2D" unique_id=138992646]
-position = Vector2(-5, -752)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border/StaticBody2D4" unique_id=138992646]
+position = Vector2(-32, -783)
 shape = SubResource("RectangleShape2D_brvga")
 
-[node name="player" parent="." unique_id=567770157 instance=ExtResource("2_2b5g2")]
-position = Vector2(-34, 62)
+[node name="Timer" type="Node" parent="." unique_id=1543492792]
 
-[node name="Timer" type="Timer" parent="." unique_id=818341440]
+[node name="cartimer" type="Timer" parent="Timer" unique_id=1212383692]
+autostart = true
 
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[node name="startcar" type="Node2D" parent="." unique_id=843770138]
+position = Vector2(526, -133)
+
+[node name="Marker2D" type="Marker2D" parent="startcar" unique_id=2004419575]
+position = Vector2(-1068, -276)
+
+[node name="Marker2D2" type="Marker2D" parent="startcar" unique_id=459071279]
+position = Vector2(-28, -215)
+
+[node name="Marker2D3" type="Marker2D" parent="startcar" unique_id=628720380]
+position = Vector2(-1072, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=618459847]
+stream = ExtResource("5_ictqi")
+autoplay = true
+parameters/looping = false
+
+[node name="objects" type="Node2D" parent="." unique_id=814749721]
+y_sort_enabled = true
+position = Vector2(-325, -500)
+
+[node name="StaticBody2D" parent="objects" unique_id=1077635872 instance=ExtResource("7_cq4o1")]
+position = Vector2(-778, -737)
+
+[node name="cute2" parent="objects" unique_id=103556176 instance=ExtResource("3_2b5g2")]
+position = Vector2(256, -242)
+
+[node name="cute" parent="objects" unique_id=588390661 instance=ExtResource("3_2b5g2")]
+position = Vector2(-320, -246)
+
+[node name="player" parent="objects" unique_id=567770157 instance=ExtResource("2_2b5g2")]
+position = Vector2(-79, 801)
+
+[node name="tree" parent="objects" unique_id=1334719376 instance=ExtResource("6_5yjc4")]
+position = Vector2(-667, 2)
+
+[node name="tree2" parent="objects" unique_id=834925501 instance=ExtResource("6_5yjc4")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=724579520]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=925361267]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -41.5
+offset_right = 41.5
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "High Score"
+horizontal_alignment = 1
+
+[connection signal="body_entered" from="border/FinisheArea2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="timeout" from="Timer/cartimer" to="." method="_on_cartimer_timeout"]

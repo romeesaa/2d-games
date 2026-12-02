@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://4lukvwmj0lcs"]
+
+[ext_resource type="Script" uid="uid://c33qw43bohhit" path="res://gr.gd" id="1_hrp60"]
+[ext_resource type="Texture2D" uid="uid://58kopy31xbf8" path="res://graphics/objects/taxi.png" id="1_sdesu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8la5n"]
+size = Vector2(17.039997, 20.748817)
+
+[node name="gr" type="Area2D" unique_id=2039785237]
+script = ExtResource("1_hrp60")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=677542361]
+position = Vector2(446.875, 136.00003)
+rotation = 1.5707964
+scale = Vector2(9.375002, 12.559525)
+texture = ExtResource("1_sdesu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1605094924]
+position = Vector2(451.875, 157.87503)
+rotation = 1.5707964
+scale = Vector2(9.375002, 12.559525)
+shape = SubResource("RectangleShape2D_8la5n")
