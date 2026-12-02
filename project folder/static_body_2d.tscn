@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cap6hfx73a1tu"]
+
+[ext_resource type="Texture2D" uid="uid://cfe22lwgaf1k2" path="res://graphics/objects/traffic.png" id="1_yjt17"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8la5n"]
+size = Vector2(76, 128)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1077635872]
+
+[node name="Traffic" type="Sprite2D" parent="." unique_id=1890292584]
+position = Vector2(1304, 922.99994)
+scale = Vector2(5.0333333, 4.464286)
+texture = ExtResource("1_yjt17")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=689814425]
+position = Vector2(1302, 922)
+shape = SubResource("RectangleShape2D_8la5n")
