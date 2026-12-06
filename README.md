@@ -1,11 +1,11 @@
 # cross it
 
- ___this was my first ever game and luckily i was able to find a good tutorial to quide me through it. link to the tut is at the bottom.___ 
+ ___this was my second ever (First that actually has smth going on) game and luckily i was able to find a good tutorial to quide me through it. link to the tut is at the bottom.___ 
 little robert has to cross the road whilst a myriad of cars comes his way.
 can he survive without oofing? 
 
 # background
-this was my first ever game and it has some bugs buttt i wanna move on making smth else (a newer better game) since i have already spent like 6 hours on this.
+this was my second ever game and it has some bugs buttt i wanna move on making smth else (a newer better game) since i have already spent like 6 hours on this.
 
 # the game
 the game only ends if you hit a car else wise you are free to live !!
